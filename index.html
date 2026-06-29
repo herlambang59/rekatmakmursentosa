@@ -1,0 +1,1304 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CV REKAT MAKMUR SENTOSA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800;14..32,900&display=swap" rel="stylesheet" />
+    <style>
+        /* ===== RESET & BASE ===== */
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #FF6B00;
+            --primary-dark: #e05f00;
+            --secondary: #000000;
+            --background: #FFFFFF;
+            --text-primary: #111111;
+            --text-secondary: #666666;
+            --spacing-small: 8px;
+            --spacing-medium: 16px;
+            --spacing-large: 24px;
+            --radius-button: 12px;
+            --radius-card: 16px;
+            --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.08);
+            --shadow-hover: 0 16px 48px rgba(255, 107, 0, 0.15);
+            --transition: 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            --font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font);
+            background-color: var(--background);
+            color: var(--text-primary);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 var(--spacing-large);
+        }
+
+        /* ===== BUTTON ===== */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: var(--spacing-small);
+            padding: 14px 32px;
+            border: none;
+            border-radius: var(--radius-button);
+            font-family: var(--font);
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: var(--transition);
+            text-align: center;
+            line-height: 1.2;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: #FFFFFF;
+            box-shadow: 0 4px 16px rgba(255, 107, 0, 0.3);
+        }
+        .btn-primary:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 28px rgba(255, 107, 0, 0.4);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--text-primary);
+            border: 2px solid var(--text-primary);
+        }
+        .btn-outline:hover {
+            background: var(--text-primary);
+            color: #FFFFFF;
+            transform: translateY(-2px);
+        }
+
+        .btn-white {
+            background: #FFFFFF;
+            color: var(--primary);
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+        }
+        .btn-white:hover {
+            background: #f5f5f5;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 28px rgba(0, 0, 0, 0.12);
+        }
+
+        /* ===== CARD ===== */
+        .card {
+            background: var(--background);
+            border-radius: var(--radius-card);
+            box-shadow: var(--shadow-card);
+            padding: var(--spacing-large);
+            transition: var(--transition);
+        }
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        /* ===== HEADINGS ===== */
+        .heading-xl {
+            font-size: clamp(2.6rem, 6vw, 4.2rem);
+            font-weight: 900;
+            line-height: 1.08;
+            letter-spacing: -0.03em;
+        }
+
+        .heading-lg {
+            font-size: clamp(2rem, 4vw, 2.8rem);
+            font-weight: 800;
+            line-height: 1.15;
+            letter-spacing: -0.02em;
+        }
+
+        .heading-md {
+            font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+            font-weight: 700;
+            line-height: 1.25;
+        }
+
+        .heading-sm {
+            font-size: 1.1rem;
+            font-weight: 700;
+            line-height: 1.3;
+        }
+
+        .text-body {
+            font-size: 1.05rem;
+            color: var(--text-secondary);
+            line-height: 1.7;
+            max-width: 600px;
+        }
+
+        .text-body-sm {
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .text-primary {
+            color: var(--primary);
+        }
+
+        /* ===== SECTION ===== */
+        section {
+            padding: 80px 0;
+        }
+
+        .section-label {
+            display: inline-block;
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--primary);
+            background: rgba(255, 107, 0, 0.08);
+            padding: 4px 16px;
+            border-radius: 100px;
+            margin-bottom: var(--spacing-medium);
+        }
+
+        .section-header {
+            margin-bottom: 48px;
+        }
+        .section-header .heading-lg {
+            margin-bottom: var(--spacing-medium);
+        }
+        .section-header .text-body {
+            margin: 0 auto;
+        }
+
+        /* ===== GRID ===== */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            align-items: center;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+        }
+
+        .grid-4 {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+        }
+
+        /* ===== HEADER / NAV ===== */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+            transition: var(--transition);
+        }
+
+        .header.scrolled {
+            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+        }
+
+        .header .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 72px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 800;
+            font-size: 1.2rem;
+            letter-spacing: -0.02em;
+        }
+
+        .logo-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: var(--primary);
+            border-radius: var(--radius-button);
+            color: #fff;
+            font-size: 1.3rem;
+        }
+
+        .logo span {
+            color: var(--primary);
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-weight: 500;
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+            transition: var(--transition);
+            position: relative;
+        }
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--text-primary);
+        }
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .nav-cta {
+            display: none;
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            background: none;
+            border: none;
+            padding: 4px;
+        }
+        .hamburger span {
+            display: block;
+            width: 26px;
+            height: 2.5px;
+            background: var(--text-primary);
+            border-radius: 4px;
+            transition: var(--transition);
+        }
+        .hamburger.open span:nth-child(1) {
+            transform: rotate(45deg) translate(5px, 5px);
+        }
+        .hamburger.open span:nth-child(2) {
+            opacity: 0;
+        }
+        .hamburger.open span:nth-child(3) {
+            transform: rotate(-45deg) translate(5px, -5px);
+        }
+
+        /* ===== HERO ===== */
+        .hero {
+            padding: 140px 0 80px;
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(165deg, #FFF9F5 0%, #FFFFFF 60%);
+        }
+
+        .hero .grid-2 {
+            gap: 60px;
+        }
+
+        .hero-content .heading-xl {
+            margin-bottom: var(--spacing-medium);
+        }
+
+        .hero-content .text-body {
+            margin-bottom: var(--spacing-large);
+            font-size: 1.15rem;
+            max-width: 520px;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: var(--spacing-medium);
+            margin-top: var(--spacing-large);
+        }
+
+        .hero-image {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .hero-illustration {
+            width: 100%;
+            max-width: 500px;
+            aspect-ratio: 1 / 1;
+            background: linear-gradient(145deg, rgba(255, 107, 0, 0.06), rgba(255, 107, 0, 0.02));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            padding: 20px;
+        }
+
+        .hero-illustration .emoji-big {
+            font-size: 12rem;
+            line-height: 1;
+            filter: drop-shadow(0 12px 40px rgba(255, 107, 0, 0.2));
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%,
+            100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-18px);
+            }
+        }
+
+        .hero-badge {
+            position: absolute;
+            bottom: 20px;
+            right: 10%;
+            background: var(--background);
+            padding: 12px 20px;
+            border-radius: 100px;
+            box-shadow: var(--shadow-card);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            animation: float 6s ease-in-out infinite 1s;
+        }
+        .hero-badge .badge-dot {
+            width: 10px;
+            height: 10px;
+            background: #22c55e;
+            border-radius: 50%;
+            display: inline-block;
+            animation: pulse-dot 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse-dot {
+            0%,
+            100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+            50% {
+                opacity: 0.5;
+                transform: scale(0.8);
+            }
+        }
+
+        /* ===== STATS ===== */
+        .stats {
+            background: var(--secondary);
+            color: #fff;
+            padding: 48px 0;
+        }
+
+        .stats .grid-4 {
+            gap: 32px;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+        .stat-number {
+            font-size: 2.6rem;
+            font-weight: 900;
+            letter-spacing: -0.02em;
+            color: var(--primary);
+        }
+        .stat-label {
+            font-size: 0.95rem;
+            opacity: 0.7;
+            margin-top: 4px;
+        }
+
+        /* ===== SERVICES ===== */
+        .services {
+            background: #FCFCFC;
+        }
+
+        .service-card {
+            text-align: center;
+            padding: 40px 32px;
+        }
+
+        .service-icon {
+            font-size: 3.2rem;
+            margin-bottom: var(--spacing-medium);
+            display: block;
+        }
+
+        .service-card .heading-sm {
+            margin-bottom: var(--spacing-small);
+        }
+
+        .service-card .text-body-sm {
+            margin: 0 auto;
+            max-width: 260px;
+        }
+
+        /* ===== ABOUT ===== */
+        .about-image {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(145deg, rgba(255, 107, 0, 0.04), rgba(255, 107, 0, 0.01));
+            border-radius: var(--radius-card);
+            padding: 40px;
+            min-height: 300px;
+        }
+
+        .about-image .emoji-big {
+            font-size: 8rem;
+            filter: drop-shadow(0 8px 24px rgba(255, 107, 0, 0.12));
+        }
+
+        .about-content .text-body {
+            margin-bottom: var(--spacing-large);
+        }
+
+        .about-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-medium);
+        }
+        .about-list li {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 500;
+        }
+        .about-list li::before {
+            content: '✓';
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 28px;
+            height: 28px;
+            background: var(--primary);
+            color: #fff;
+            border-radius: 50%;
+            font-weight: 700;
+            font-size: 0.85rem;
+            flex-shrink: 0;
+        }
+
+        /* ===== PRODUCTS ===== */
+        .products {
+            background: #FCFCFC;
+        }
+
+        .product-card {
+            padding: 28px 24px 32px;
+            text-align: center;
+        }
+        .product-card .product-emoji {
+            font-size: 4rem;
+            margin-bottom: var(--spacing-medium);
+            display: block;
+        }
+        .product-card .heading-sm {
+            margin-bottom: var(--spacing-small);
+        }
+        .product-card .text-body-sm {
+            margin-bottom: var(--spacing-medium);
+        }
+        .product-tag {
+            display: inline-block;
+            background: rgba(255, 107, 0, 0.08);
+            color: var(--primary);
+            font-weight: 600;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            padding: 4px 14px;
+            border-radius: 100px;
+        }
+
+        /* ===== TESTIMONIALS ===== */
+        .testimonial-card {
+            padding: 32px 28px;
+            position: relative;
+        }
+        .testimonial-card .quote {
+            font-size: 1.05rem;
+            line-height: 1.7;
+            margin-bottom: var(--spacing-medium);
+            color: var(--text-primary);
+            font-weight: 500;
+        }
+        .testimonial-card .quote::before {
+            content: '"';
+            font-size: 2.4rem;
+            color: var(--primary);
+            opacity: 0.3;
+            margin-right: 4px;
+        }
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+        .testimonial-avatar {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: var(--primary);
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+        .testimonial-name {
+            font-weight: 700;
+            font-size: 0.95rem;
+        }
+        .testimonial-role {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+        }
+
+        /* ===== CTA ===== */
+        .cta {
+            background: var(--secondary);
+            color: #fff;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta::before {
+            content: '🍽️';
+            position: absolute;
+            right: -40px;
+            bottom: -40px;
+            font-size: 18rem;
+            opacity: 0.04;
+            pointer-events: none;
+        }
+
+        .cta .container {
+            position: relative;
+            z-index: 2;
+        }
+
+        .cta .grid-2 {
+            gap: 48px;
+        }
+
+        .cta-content .heading-lg {
+            color: #fff;
+            margin-bottom: var(--spacing-medium);
+        }
+        .cta-content .text-body {
+            color: rgba(255, 255, 255, 0.7);
+            max-width: 480px;
+            margin-bottom: var(--spacing-large);
+        }
+
+        .cta-form {
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-medium);
+        }
+        .cta-form input {
+            padding: 14px 20px;
+            border: none;
+            border-radius: var(--radius-button);
+            font-family: var(--font);
+            font-size: 1rem;
+            background: rgba(255, 255, 255, 0.08);
+            color: #fff;
+            outline: none;
+            transition: var(--transition);
+            border: 2px solid transparent;
+        }
+        .cta-form input::placeholder {
+            color: rgba(255, 255, 255, 0.4);
+        }
+        .cta-form input:focus {
+            border-color: var(--primary);
+            background: rgba(255, 255, 255, 0.14);
+        }
+
+        .cta-form .btn-primary {
+            align-self: flex-start;
+            padding: 14px 40px;
+            background: var(--primary);
+            color: #fff;
+            font-weight: 700;
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            background: #0a0a0a;
+            color: rgba(255, 255, 255, 0.6);
+            padding: 48px 0 32px;
+            border-top: 1px solid rgba(255, 255, 255, 0.04);
+        }
+
+        .footer .container {
+            display: flex;
+            flex-direction: column;
+            gap: 32px;
+        }
+
+        .footer-top {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 32px;
+        }
+
+        .footer-brand .logo {
+            color: #fff;
+        }
+        .footer-brand .logo span {
+            color: var(--primary);
+        }
+        .footer-brand p {
+            margin-top: var(--spacing-small);
+            max-width: 280px;
+            font-size: 0.95rem;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 48px;
+            flex-wrap: wrap;
+        }
+        .footer-links h4 {
+            color: #fff;
+            font-weight: 700;
+            margin-bottom: var(--spacing-small);
+            font-size: 0.95rem;
+        }
+        .footer-links ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+        .footer-links a {
+            font-size: 0.9rem;
+            transition: var(--transition);
+        }
+        .footer-links a:hover {
+            color: #fff;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+            padding-top: 24px;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 16px;
+            font-size: 0.85rem;
+        }
+        .footer-bottom a {
+            transition: var(--transition);
+        }
+        .footer-bottom a:hover {
+            color: #fff;
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 16px;
+        }
+        .footer-social a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.04);
+            transition: var(--transition);
+            font-size: 1.1rem;
+        }
+        .footer-social a:hover {
+            background: var(--primary);
+            color: #fff;
+            transform: translateY(-2px);
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 1024px) {
+            .grid-4 {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .hero-illustration .emoji-big {
+                font-size: 8rem;
+            }
+        }
+
+        @media (max-width: 868px) {
+            .grid-2 {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+
+            .grid-3 {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .hero {
+                padding: 120px 0 60px;
+                text-align: center;
+            }
+            .hero-content .text-body {
+                margin: 0 auto var(--spacing-large);
+            }
+            .hero-actions {
+                justify-content: center;
+            }
+            .hero-illustration .emoji-big {
+                font-size: 6rem;
+            }
+            .hero-badge {
+                bottom: 0px;
+                right: 5%;
+                padding: 8px 16px;
+                font-size: 0.8rem;
+            }
+            .hero-illustration {
+                max-width: 380px;
+                margin: 0 auto;
+            }
+
+            .nav-links {
+                position: fixed;
+                top: 72px;
+                left: 0;
+                right: 0;
+                background: rgba(255, 255, 255, 0.98);
+                backdrop-filter: blur(12px);
+                flex-direction: column;
+                padding: 32px 24px;
+                gap: 20px;
+                border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+                transform: translateY(-120%);
+                opacity: 0;
+                transition: var(--transition);
+                pointer-events: none;
+            }
+            .nav-links.open {
+                transform: translateY(0);
+                opacity: 1;
+                pointer-events: all;
+            }
+            .nav-links a {
+                font-size: 1.1rem;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+            .nav-cta {
+                display: inline-flex;
+            }
+
+            .cta .grid-2 {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            .cta-form .btn-primary {
+                align-self: center;
+            }
+            .cta-form input {
+                text-align: center;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .grid-3 {
+                grid-template-columns: 1fr;
+            }
+            .grid-4 {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            section {
+                padding: 56px 0;
+            }
+
+            .heading-xl {
+                font-size: 2.2rem;
+            }
+            .heading-lg {
+                font-size: 1.8rem;
+            }
+
+            .stats .grid-4 {
+                grid-template-columns: 1fr 1fr;
+                gap: 24px;
+            }
+            .stat-number {
+                font-size: 2rem;
+            }
+
+            .footer-top {
+                flex-direction: column;
+            }
+            .footer-links {
+                flex-direction: column;
+                gap: 24px;
+            }
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+            .footer-social {
+                justify-content: center;
+            }
+
+            .hero-illustration .emoji-big {
+                font-size: 4.8rem;
+            }
+            .hero-badge {
+                display: none;
+            }
+        }
+
+        @media (max-width: 400px) {
+            .grid-4 {
+                grid-template-columns: 1fr;
+            }
+            .btn {
+                padding: 12px 24px;
+                font-size: 0.9rem;
+            }
+            .container {
+                padding: 0 var(--spacing-medium);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header class="header" id="header">
+        <div class="container">
+            <a href="#" class="logo">
+                <span class="logo-icon">🍲</span>
+                REKAT<span>MAKMUR</span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#services">Layanan</a></li>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#products">Produk</a></li>
+                <li><a href="#testimonials">Ulasan</a></li>
+                <li><a href="#contact" class="btn btn-primary nav-cta">Hubungi</a></li>
+            </ul>
+
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="grid-2">
+                <div class="hero-content">
+                    <span class="section-label">✨ Partner Kuliner Anda</span>
+                    <h1 class="heading-xl">
+                        Cita Rasa <br /><span class="text-primary">Istimewa</span> Setiap Hari
+                    </h1>
+                    <p class="text-body">
+                        CV REKAT MAKMUR SENTOSA menghadirkan solusi kuliner terbaik untuk
+                        bisnis Anda — dari bahan baku pilihan hingga layanan katering profesional.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary">Pesan Sekarang →</a>
+                        <a href="#services" class="btn btn-outline">Jelajahi Layanan</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="hero-illustration">
+                        <span class="emoji-big">🍜</span>
+                        <div class="hero-badge">
+                            <span class="badge-dot"></span>
+                            Fresh &amp; Halal
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== STATS ===== -->
+    <section class="stats">
+        <div class="container">
+            <div class="grid-4">
+                <div class="stat-item">
+                    <div class="stat-number">12+</div>
+                    <div class="stat-label">Tahun Pengalaman</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">150+</div>
+                    <div class="stat-label">Klien Puas</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Menu Spesial</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Halal &amp; Terpercaya</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SERVICES ===== -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-label">💡 Layanan</span>
+                <h2 class="heading-lg">Solusi Kuliner <span class="text-primary">Lengkap</span></h2>
+                <p class="text-body">
+                    Kami menyediakan berbagai layanan untuk memenuhi kebutuhan bisnis kuliner Anda.
+                </p>
+            </div>
+            <div class="grid-3">
+                <div class="card service-card">
+                    <span class="service-icon">🥘</span>
+                    <h3 class="heading-sm">Katering Profesional</h3>
+                    <p class="text-body-sm">
+                        Layanan katering untuk acara perusahaan, pernikahan, dan berbagai event spesial.
+                    </p>
+                </div>
+                <div class="card service-card">
+                    <span class="service-icon">🛒</span>
+                    <h3 class="heading-sm">Supplier Bahan Baku</h3>
+                    <p class="text-body-sm">
+                        Distribusi bahan makanan segar dan berkualitas tinggi untuk industri kuliner.
+                    </p>
+                </div>
+                <div class="card service-card">
+                    <span class="service-icon">👨‍🍳</span>
+                    <h3 class="heading-sm">Konsultasi Menu</h3>
+                    <p class="text-body-sm">
+                        Bantuan profesional dalam mengembangkan menu dan konsep kuliner Anda.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="grid-2">
+                <div class="about-image">
+                    <span class="emoji-big">🏆</span>
+                </div>
+                <div class="about-content">
+                    <span class="section-label">🌟 Tentang Kami</span>
+                    <h2 class="heading-lg">
+                        Dedikasi untuk <span class="text-primary">Kuliner Nusantara</span>
+                    </h2>
+                    <p class="text-body">
+                        CV REKAT MAKMUR SENTOSA berdiri sejak 2014 dengan misi menghadirkan
+                        cita rasa autentik Indonesia melalui layanan kuliner yang profesional
+                        dan berintegritas.
+                    </p>
+                    <ul class="about-list">
+                        <li>Bahan baku pilihan dari petani lokal</li>
+                        <li>Standar kebersihan &amp; kehalalan ketat</li>
+                        <li>Tim chef berpengalaman</li>
+                        <li>Komitmen pada kepuasan pelanggan</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PRODUCTS ===== -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-label">🍽️ Produk Unggulan</span>
+                <h2 class="heading-lg">Menu <span class="text-primary">Spesial</span> Kami</h2>
+                <p class="text-body">
+                    Ragam hidangan yang siap memanjakan lidah Anda dan tamu-tamu istimewa.
+                </p>
+            </div>
+            <div class="grid-3">
+                <div class="card product-card">
+                    <span class="product-emoji">🍛</span>
+                    <h3 class="heading-sm">Nasi Goreng Spesial</h3>
+                    <p class="text-body-sm">Nasi goreng dengan bumbu rempah pilihan dan topping premium.</p>
+                    <span class="product-tag">Best Seller</span>
+                </div>
+                <div class="card product-card">
+                    <span class="product-emoji">🥩</span>
+                    <h3 class="heading-sm">Rendang Sapi</h3>
+                    <p class="text-body-sm">Rendang daging sapi empuk dengan bumbu khas Padang.</p>
+                    <span class="product-tag">Signature</span>
+                </div>
+                <div class="card product-card">
+                    <span class="product-emoji">🍰</span>
+                    <h3 class="heading-sm">Kue &amp; Dessert</h3>
+                    <p class="text-body-sm">Beragam kue tradisional dan modern untuk segala acara.</p>
+                    <span class="product-tag">Favorit</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-label">💬 Ulasan</span>
+                <h2 class="heading-lg">Apa Kata <span class="text-primary">Klien</span></h2>
+                <p class="text-body">Pengalaman nyata dari mitra dan pelanggan setia kami.</p>
+            </div>
+            <div class="grid-3">
+                <div class="card testimonial-card">
+                    <p class="quote">Katering REKAT MAKMUR benar-benar luar biasa! Makanan enak, penyajian rapi, dan tepat waktu. Sangat direkomendasikan.</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">A</div>
+                        <div>
+                            <div class="testimonial-name">Andi Wijaya</div>
+                            <div class="testimonial-role">CEO, Event Organizer</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card testimonial-card">
+                    <p class="quote">Supplier bahan baku yang sangat terpercaya. Kualitas selalu terjaga, pengiriman cepat. Mitra andal untuk restoran kami.</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">S</div>
+                        <div>
+                            <div class="testimonial-name">Siti Rahma</div>
+                            <div class="testimonial-role">Owner, Rumah Makan Sari</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card testimonial-card">
+                    <p class="quote">Tim konsultasi menu sangat membantu kami mengembangkan konsep baru. Hasilnya, penjualan meningkat 40%!</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">R</div>
+                        <div>
+                            <div class="testimonial-name">Rudi Hartono</div>
+                            <div class="testimonial-role">Manajer, Cafe Modern</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CTA / CONTACT ===== -->
+    <section class="cta" id="contact">
+        <div class="container">
+            <div class="grid-2">
+                <div class="cta-content">
+                    <span class="section-label" style="color:var(--primary);background:rgba(255,107,0,0.12);">📞 Hubungi Kami</span>
+                    <h2 class="heading-lg">Siap Memulai <br /><span style="color:var(--primary);">Kolaborasi Kuliner?</span></h2>
+                    <p class="text-body">
+                        Konsultasikan kebutuhan kuliner Anda dengan tim kami. Kami siap membantu
+                        mewujudkan cita rasa terbaik untuk bisnis Anda.
+                    </p>
+                </div>
+                <div>
+                    <form class="cta-form" id="contactForm">
+                        <input type="text" placeholder="Nama lengkap" required />
+                        <input type="email" placeholder="Alamat email" required />
+                        <input type="tel" placeholder="Nomor telepon" />
+                        <button type="submit" class="btn btn-primary">
+                            Kirim Pesan →
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">🍲</span>
+                        REKAT<span>MAKMUR</span>
+                    </a>
+                    <p>
+                        CV REKAT MAKMUR SENTOSA — Solusi kuliner terpercaya untuk bisnis Anda.
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <div>
+                        <h4>Perusahaan</h4>
+                        <ul>
+                            <li><a href="#about">Tentang</a></li>
+                            <li><a href="#services">Layanan</a></li>
+                            <li><a href="#products">Produk</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4>Bantuan</h4>
+                        <ul>
+                            <li><a href="#contact">Kontak</a></li>
+                            <li><a href="#">FAQ</a></li>
+                            <li><a href="#">Kebijakan Privasi</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4>Kontak</h4>
+                        <ul>
+                            <li><a href="mailto:info@rekatsentosa.com">info@rekatsentosa.com</a></li>
+                            <li><a href="tel:+628123456789">+62 812-3456-7890</a></li>
+                            <li>Jakarta, Indonesia</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 CV REKAT MAKMUR SENTOSA. All rights reserved.</span>
+                <div class="footer-social">
+                    <a href="#" aria-label="Instagram">📷</a>
+                    <a href="#" aria-label="Facebook">👍</a>
+                    <a href="#" aria-label="YouTube">▶️</a>
+                    <a href="#" aria-label="TikTok">🎵</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== SCRIPTS ===== -->
+    <script>
+        // --- Hamburger toggle ---
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('open');
+            navLinks.classList.toggle('open');
+        });
+
+        // Close nav on link click (mobile)
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('open');
+                navLinks.classList.remove('open');
+            });
+        });
+
+        // --- Header scroll shadow ---
+        const header = document.getElementById('header');
+        let lastScroll = 0;
+
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            if (currentScroll > 40) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+            lastScroll = currentScroll;
+        });
+
+        // --- Contact form submission ---
+        const contactForm = document.getElementById('contactForm');
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const btn = contactForm.querySelector('.btn-primary');
+            const originalText = btn.textContent;
+
+            btn.textContent = '✅ Terkirim!';
+            btn.style.background = '#22c55e';
+            btn.style.boxShadow = '0 4px 16px rgba(34,197,94,0.3)';
+
+            setTimeout(() => {
+                btn.textContent = originalText;
+                btn.style.background = '';
+                btn.style.boxShadow = '';
+                contactForm.reset();
+            }, 3000);
+        });
+
+        // --- Smooth scroll for anchor links (progressive enhancement) ---
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                const target = document.querySelector(targetId);
+                if (target) {
+                    e.preventDefault();
+                    const headerHeight = header.offsetHeight;
+                    const targetPosition = target.getBoundingClientRect().top + window.pageYOffset -
+                        headerHeight - 12;
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
